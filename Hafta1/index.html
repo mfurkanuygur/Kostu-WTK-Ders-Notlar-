@@ -4,11 +4,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- "title" etiketi ile tarayıcıda yer alan sekmenin ismi değiştirilebilir. -->
     <title>Kostu</title>
 </head>
 
 <body>
     Hello world
+
+    <!-- Yorum satırı oluşturmak için alt satırda yer alan kod kullanılır. Yorum satırları kullanıcıya gözükmez -->
+    <!--  Yorum  -->
+
+    <!--Başlık etiketleri-->
     <h1>1.Derece Başlık</h1>
     <h2>2.Derece Başlık</h2>
     <h3>3.Derece Başlık</h3>
@@ -16,26 +22,38 @@
     <h5>5.Derece Başlık</h5>
     <h6>6.Derece Başlık</h6>
 
+    <!--Paragraf etiketi-->
     <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's
         standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make
         a type specimen book. It has survived not only five centuries, but also the lea</p>
     <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's
         standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make
         a type specimen book. It has survived not only five centuries, but also the lea</p>
-    <br>
-    <hr>
     <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's
         standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make
         a type specimen book. It has survived not only five centuries, but also the lea</p>
 
+    <!--Link etiketi-->
+    <!--"href" gidilecek olan adres buraya yazılır-->
+    <!--"target" özelliği kullanıcının tıkladığı linkin nerede açılacağını ifade eder(yeni bir sekme, yeni bir pencere, aynı sayfa gibi)-->
     <a href="https://kocaelisaglik.edu.tr/" title="a etiketi hakkında" target="_blank">anchor</a>
+    
+    <!-- Boş satır eklemek için kullanılır-->
+    <br>
+    <br>
 
+    <!--Resim etiketi-->
+    <!--"src" özelliği resmin kaynağını ifade eder.(bir link olabilir, bilgisayar içinden bir dosyada olabilir.)-->
+    <!--"alt" özelliği resmin yüklenememesi/görüntülenememesi durumunda resme ait bir açıklamadır. Denemek için resme ait linkten bir karakter silebilirsiniz-->
+    <!--"width" ve "height" özelliği resmin genişlik ve yüksekliği değiştirilebilir-->
     <img src="https://avatars.mds.yandex.net/i?id=1fc2cdb2c9bd904774a79e844d77d5625eb62ad2-3523167-images-thumbs&n=13"
-        alt="resim var burada" width="200" height="200">
+        alt="Bu bir resimdir" width="100" height="100">
 
-
-
-
+    <!--Etiketler iç içede kullanılabilir. Kullanıcı resme tıkladığında gitmek istediği linke gider ve link yeni sekmede açılır.-->
+    <a href="https://kocaelisaglik.edu.tr/" target="_blank">
+        <img src="https://avatars.mds.yandex.net/i?id=1fc2cdb2c9bd904774a79e844d77d5625eb62ad2-3523167-images-thumbs&n=13"
+        alt="Bu bir resimdir" width="100" height="100">
+    </a>
 
 </body>
 
