@@ -1,0 +1,47 @@
+body {
+    /* Yorum satırlarını kaldırmak için ctrl+ö kısayolunu kullanabilirsiniz. */
+    
+    /* background-image: url(https://avatars.mds.yandex.net/i?id=1ae9ce0282c435c511857df8581d4a13c244d721-9137656-images-thumbs&n=13); */
+    /* background-position: center; */
+    /* background-repeat: no-repeat; */
+}
+
+/* HTML dosyasında yazmış olduğunuz bir elemente stil vermek için şablonumuz şu şekilde: */
+/* 
+element_adi {
+    özellik: değer;
+
+örnek olarak aşağıdaki gibi:
+    color:red;
+    background-color:blue;
+    font-size:14px;
+}
+
+*/
+
+.liste_baslik{
+/* Burada class yardımıyla stil verdik.
+Mantık aslında tamamen aynı sadece etiket ismi yerine vermiş olduğumuz class ismini uygun biçimde yazarak kullanmış olduk.*/
+    font-size: 18px;
+    color: black;
+    font-weight: bold;
+    text-align: center;
+}
+p {
+    color: red;
+}
+
+div {
+    width: 100px;
+    height: 100px;
+    background-color: darkgray;
+    border-color: black;
+    border-style: solid;
+    border-width: 20px;
+    border-radius: 50px;
+    border-width: 30px;
+    /* border: 10px solid black; */
+    margin: 50px;
+    padding: 100px;
+
+}
