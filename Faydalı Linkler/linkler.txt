@@ -1,0 +1,12 @@
+Flex kavramı hakkında
+    https://css-tricks.com/snippets/css/a-guide-to-flexbox/
+    https://www.w3schools.com/css/css3_flexbox.asp
+
+Grid kavramı hakkında
+    https://css-tricks.com/snippets/css/complete-guide-grid/
+    https://www.w3schools.com/css/css_grid.asp
+
+
+Klonlanacak Siteler
+    https://jobstack-shreethemes.vercel.app/index-three
+    https://shreethemes.in/index.html
