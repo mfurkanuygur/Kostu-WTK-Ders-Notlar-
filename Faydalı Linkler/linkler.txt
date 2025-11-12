@@ -14,3 +14,11 @@ Klonlanacak Siteler
     05/11/2025
     https://shreethemes.in/upstart/layouts/index.html#
     https://themesdesign.in/styza/layout/index-2-dark.html
+
+
+Çalışma Sayfaları
+    HTML için
+        https://www.w3schools.com/html/default.asp
+    CSS için
+        https://www.w3schools.com/css/default.asp
+    
